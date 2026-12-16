@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Sample in the LiveSplit .lss layout, written for the tests. -->
+<Run version="1.7.0">
+  <GameIcon />
+  <GameName>Super Pixel Bros. &amp; Co</GameName>
+  <CategoryName>Any%</CategoryName>
+  <Metadata>
+    <Run id="" />
+    <Platform usesEmulator="False">
+    </Platform>
+  </Metadata>
+  <Offset>00:00:00</Offset>
+  <AttemptCount>42</AttemptCount>
+  <AttemptHistory>
+    <Attempt id="1" started="01/01/2026 10:00:00" isStartedSynced="True" ended="01/01/2026 11:00:00" isEndedSynced="True">
+      <RealTime>01:00:10.0000000</RealTime>
+    </Attempt>
+    <Attempt id="2" started="01/02/2026 10:00:00" isStartedSynced="True" ended="01/02/2026 10:01:00" isEndedSynced="True" />
+    <Attempt id="3" started="01/03/2026 10:00:00" isStartedSynced="True" ended="01/03/2026 11:00:00" isEndedSynced="True">
+      <RealTime>01:00:03.0000000</RealTime>
+      <GameTime>00:56:40.0000000</GameTime>
+    </Attempt>
+  </AttemptHistory>
+  <Segments>
+    <Segment>
+      <Name>World 1</Name>
+      <Icon />
+      <SplitTimes>
+        <SplitTime name="Personal Best">
+          <RealTime>00:01:02.5000000</RealTime>
+          <GameTime>00:01:00.0000000</GameTime>
+        </SplitTime>
+      </SplitTimes>
+      <BestSegmentTime>
+        <RealTime>00:01:01.0000000</RealTime>
+        <GameTime>00:00:59.0000000</GameTime>
+      </BestSegmentTime>
+      <SegmentHistory />
+    </Segment>
+    <Segment>
+      <Name>World 2</Name>
+      <Icon />
+      <SplitTimes>
+        <SplitTime name="Personal Best" />
+      </SplitTimes>
+      <BestSegmentTime>
+        <RealTime>00:00:59.0000000</RealTime>
+      </BestSegmentTime>
+      <SegmentHistory />
+    </Segment>
+    <Segment>
+      <Name>Castle</Name>
+      <Icon />
+      <SplitTimes>
+        <SplitTime name="Personal Best">
+          <RealTime>00:03:10.2500000</RealTime>
+          <GameTime>00:03:00</GameTime>
+        </SplitTime>
+      </SplitTimes>
+      <BestSegmentTime>
+        <RealTime>00:01:04.0000000</RealTime>
+      </BestSegmentTime>
+      <SegmentHistory />
+    </Segment>
+    <Segment>
+      <Name>Final &lt;Boss&gt;</Name>
+      <Icon />
+      <SplitTimes>
+        <SplitTime name="Personal Best">
+          <RealTime>01:00:03.0000000</RealTime>
+          <GameTime>00:56:40.0000000</GameTime>
+        </SplitTime>
+      </SplitTimes>
+      <BestSegmentTime />
+      <SegmentHistory />
+    </Segment>
+  </Segments>
+  <AutoSplitterSettings />
+</Run>
